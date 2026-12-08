@@ -6,7 +6,7 @@ nav_order: 2
 
 # Huawei Team Challenge Rules
 
-**Updated: 4 December 2026.**
+**Updated: 8 December 2026.**
 
 The tasks of the Huawei Team Challenge are provided by the sponsor Huawei Technologies Co., Ltd and its Affiliates (“Huawei”). These rules list where the Huawei Team Challenge differs from the Individual Contest and Team Contest of the International Collegiate Artificial Intelligence Contest (ICAIC). All rules not mentioned here are the same as in the ICAIC Contest Rules.
 
